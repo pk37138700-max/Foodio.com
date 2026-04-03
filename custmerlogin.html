@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register</title>
+    <link rel="shortcut icon" href="../assets/image.png" type="image/x-icon">
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .wrapper {
+            width: 380px;
+        }
+        
+        .container {
+            width: 350px;
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+            margin-bottom: 25px;
+        }
+        
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        input {
+            width: 92%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        
+        button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 12px;
+            background: #ff7300;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background: #fca000;
+        }
+        
+        input {
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+
+        <div class="container" id="login">
+            <h2>Login</h2>
+            <form action="./login.php" method="POST">
+                <input type="text" name="mobile" placeholder="Enter Mobile Number" maxlength="10" required>
+                <button type="submit">Login</button>
+            </form>
+
+        </div>
+
+
+        <div class="container" id="register">
+            <h2>Register</h2>
+            <form action="./register.php" method="POST">
+                <input type="text" name="mobile" placeholder="Enter Mobile Number" maxlength="10" required>
+                <button type="submit">Register</button>
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
